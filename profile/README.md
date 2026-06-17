@@ -10,10 +10,12 @@ Contributions and collaborations are always welcome.
 - 📏 You Rule the development for
 
 ### Projects
-| Project | Status |
-|---------|--------|
-| [linux 4.14 with ReSukiSU and Droidspaces-OSS support](https://github.com/revive-selene/android_kernel_xiaomi_selene) | 🟡 Work In Progress |
-| postmarketOS port? | 🔴 Not now ig |
+
+| Repository | Description | Status |
+|------------|-------------|--------|
+| [android_kernel_xiaomi_selene](https://github.com/revive-selene/android_kernel_xiaomi_selene) | linux 4.14 with KernelSU-Next, ReSukiSU and Droidspaces-OSS support with some enchantment | 🟡 WIP |
+| [postmarketOS-selene](#) | postnarketOS port? | 🔴 Planned |
 
 ---
 > Not affiliated with any political party. MSGA is just a meme.
+
